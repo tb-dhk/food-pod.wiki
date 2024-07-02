@@ -9,7 +9,11 @@
       "Home.md"
     ],
     "order": [
-      "the-food:pod-project.md"
+      "the-food:pod-project.md",
+      "the-food:pod-bin.md",
+      "the-food:pod-app.md",
+      "image-recognition-model.md",
+      "credits.md"
     ]
   },
   "separator": ":-",
