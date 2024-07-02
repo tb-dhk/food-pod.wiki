@@ -1,8 +1,8 @@
 welcome to the food:pod wiki!
 
-# food:pod
+# the food:pod project
 
-the food:pod is a project by students from hwa chong institution aimed at reducing food wastage through innovative technology. it consists of three main components: the app, the bin, and the ai model.
+the food:pod project is a project by students from hwa chong institution aimed at reducing food wastage through innovative technology. it consists of three main components: the app, the bin, and the ai model.
 
 ## components
 
